@@ -1,0 +1,70 @@
+{
+  "regulation_name": "IRDAI Master Circular on Health Insurance Business, 2024",
+  "effective_date": "2024-05-29",
+  "circular_ref": "IRDAI/HLT/CIR/PRO/84/5/2024",
+  "rules": [
+    {
+      "source_id": "IRDAI-2024-2.1",
+      "clause_number": "Chapter III, Clause 2.1",
+      "title": "1-Hour Cashless Pre-Authorization Decision SLA",
+      "category": "sla_breach",
+      "summary": "Insurers must decide on requests for cashless authorization immediately and within 1 hour of receiving the request.",
+      "exact_excerpt": "Insurer shall decide on the request for cashless authorization immediately, and in any case within one hour of receipt of the request. Insurers shall put in place necessary systems and procedures to ensure 100% cashless claim settlement in a time-bound manner.",
+      "remedy": "Formal SLA violation complaint to Insurer GRO and IRDAI Bima Bharosa."
+    },
+    {
+      "source_id": "IRDAI-2024-2.2",
+      "clause_number": "Chapter III, Clause 2.2",
+      "title": "3-Hour Final Cashless Discharge Authorization SLA",
+      "category": "sla_breach",
+      "summary": "Insurers must grant final discharge authorization within 3 hours of receiving the discharge request from the hospital. If delayed beyond 3 hours, any additional amount charged by the hospital must be borne by the insurer from shareholders' funds.",
+      "exact_excerpt": "The insurer shall grant final authorization within three hours of the receipt of discharge authorization request from the hospital. In no case, the policyholder shall be made to wait to be discharged from the Hospital. If there is any delay beyond three hours, the additional amount if any charged by the hospital shall be borne by the insurer from shareholder's fund.",
+      "remedy": "Full reimbursement of any extra room rent, monitoring, or extended-stay charges caused by TPA discharge delay exceeding 3 hours."
+    },
+    {
+      "source_id": "IRDAI-2024-3.2",
+      "clause_number": "Chapter II, Clause 3.2 (Proportionate Deductions & Standardization)",
+      "title": "Exemption of Pharmacy, Implants & Diagnostics at MRP from Proportionate Deductions",
+      "category": "proportionate_deduction",
+      "summary": "Even when a policyholder opts for a room category higher than policy eligibility, insurers are prohibited from applying proportionate deductions to Cost of Pharmacy/Medicines, Consumables, Implants/Medical Devices (e.g., stents, prostheses), and Diagnostics billed at MRP or uniform hospital rates.",
+      "exact_excerpt": "Insurers are not permitted to apply proportionate deductions on 'Cost of Pharmacy and Medicines', 'Cost of Implants and Medical Devices', and 'Cost of Diagnostics' where charges do not vary by room category or are billed at MRP. Proportionate deductions, if explicitly specified in the policy contract, may apply only to Associate Medical Expenses that vary strictly with room category.",
+      "remedy": "Immediate reversal and refund of the illegally deducted proportionate share on stents, implants, pharmacy medicines, and MRP diagnostics."
+    },
+    {
+      "source_id": "IRDAI-2024-4.1",
+      "clause_number": "Chapter IV, Annexure-I (List of Non-Medical Items & Consumables)",
+      "title": "Strict Boundary Between Non-Payable Toiletries and Payable Clinical Consumables",
+      "category": "consumables_misclassification",
+      "summary": "Only items expressly enumerated in IRDAI's standardized List I (non-medical toiletries, attendant food, registration charges) may be disallowed as non-payable consumables. Therapeutic blood products (SDP/RDP platelets), IV cannulas, surgical tubing, and clinical administration sets integral to active treatment cannot be disallowed as general consumables.",
+      "exact_excerpt": "Disallowance under non-medical expenses shall be strictly restricted to items explicitly listed in List I (Items for which coverage is not available). Therapeutic procedures, blood and blood component transfusions, and essential clinical consumables subsumed into procedure/treatment costs shall not be arbitrarily classified as non-payable toiletries.",
+      "remedy": "Reclassification and full payment of wrongly disallowed clinical procedures, platelet/blood products, and therapeutic administration consumables."
+    },
+    {
+      "source_id": "IRDAI-2024-5.1",
+      "clause_number": "Chapter III, Clause 5.1 (Claim Settlement & Itemized Deduction Disclosure)",
+      "title": "Mandatory Itemized Disallowance Justification & No Unilateral Repudiation",
+      "category": "procedural_violation",
+      "summary": "Every partial deduction or claim disallowance must cite the exact policy clause and line-item calculation. Blanket lump-sum deductions without itemized justification are invalid, and no claim may be repudiated without approval of the Claims Review Committee (CRC).",
+      "exact_excerpt": "Every settlement letter shall furnish complete line-item particulars of amounts claimed, amounts approved, exact amounts disallowed, and the specific policy clause supporting each disallowance. No claim shall be repudiated without the documented approval of a three-member Claims Review Committee (CRC).",
+      "remedy": "Demand line-item regulatory justification or reversal of unsubstantiated lump-sum disallowances."
+    },
+    {
+      "source_id": "IRDAI-2024-6.1",
+      "clause_number": "Chapter II, Clause 6.1 (60-Month Moratorium Period)",
+      "title": "60-Month Moratorium Clause Against Pre-Existing Disease Non-Disclosure Repudiation",
+      "category": "moratorium_violation",
+      "summary": "After completion of 60 continuous months (5 years) of health insurance coverage (including portability and migration), no claim can be contested or repudiated on grounds of non-disclosure or misrepresentation of pre-existing diseases, except in cases of proven fraud.",
+      "exact_excerpt": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous months is called as moratorium period.",
+      "remedy": "Complete reversal of claim repudiation and full settlement of all payable hospitalization expenses, plus interest for delayed payment."
+    },
+    {
+      "source_id": "IRDAI-2024-7.1",
+      "clause_number": "Chapter V, Clause 7.1 (Ombudsman Award Compliance Penalty)",
+      "title": "₹5,000/Day Mandatory Penalty for Non-Compliance with Insurance Ombudsman Award",
+      "category": "ombudsman_penalty",
+      "summary": "If an insurer fails to comply with an Insurance Ombudsman Award within 30 days of receipt, the insurer is statutorily liable to pay a penalty of ₹5,000 per day to the complainant in addition to the award amount and penal interest.",
+      "exact_excerpt": "Where the insurer fails to comply with the award of the Insurance Ombudsman within 30 days of receipt of the award, the insurer shall be liable to pay a penalty of Rs. 5,000/- per day to the complainant until compliance, over and above the award amount and applicable interest.",
+      "remedy": "Escalation to the Insurance Ombudsman under Rule 13 of the Insurance Ombudsman Rules, 2017 (Annexure VI-A) with statutory penalty notice."
+    }
+  ]
+}

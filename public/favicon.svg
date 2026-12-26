@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="clBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8F2FF"/>
+      <stop offset="52%" stop-color="#E7F6EF"/>
+      <stop offset="100%" stop-color="#F0ECFF"/>
+    </linearGradient>
+    <linearGradient id="clShield" x1="16" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#5B46B8"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#clBg)" stroke="#D5E3F5" stroke-width="2"/>
+  <rect x="16" y="13" width="28" height="36" rx="7" fill="#FFFFFF" stroke="#C7DDFD" stroke-width="2"/>
+  <path d="M22 23H38M22 30H33M22 37H29" stroke="#5B6B82" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="43" cy="42" r="11" fill="url(#clShield)"/>
+  <path d="M38.2 42.2L41.4 45.4L48 38.8" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
